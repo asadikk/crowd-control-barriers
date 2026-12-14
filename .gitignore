@@ -1,0 +1,15 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+
+# generated / large outputs (regenerate with the pipeline, or download from the Release)
+/data/
+/runs/
+/videos/
+/figures/
+/logs/
+*.log
+
+# OS
+.DS_Store
